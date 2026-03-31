@@ -1,0 +1,77 @@
+{
+  "model_name": "CMAQ",
+  "n_samples_total": 540,
+  "n_train": 432,
+  "n_valid": 108,
+  "n_features": 29,
+  "features": [
+    "hour",
+    "day",
+    "month",
+    "dayofweek",
+    "hour_sin",
+    "hour_cos",
+    "aqi_vn",
+    "pm10_obs",
+    "cmaq_rh",
+    "cmaq_ta",
+    "cmaq_pres",
+    "pm25_obs_lag_1",
+    "pm25_obs_lag_3",
+    "pm25_obs_lag_6",
+    "pm25_obs_lag_12",
+    "pm25_obs_rollmean_3",
+    "pm25_obs_rollmean_6",
+    "pm25_obs_rollmean_12",
+    "pm25_obs_rollstd_3",
+    "pm25_obs_rollstd_6",
+    "pm25_obs_rollstd_12",
+    "aqi_vn_lag_1",
+    "aqi_vn_lag_3",
+    "pm10_obs_lag_1",
+    "pm10_obs_lag_3",
+    "pm10_obs_lag_6",
+    "stn_HN_GP",
+    "stn_HN_NC",
+    "stn_HN_NVC"
+  ],
+  "stations": [
+    "HN_GP",
+    "HN_NC",
+    "HN_NVC"
+  ],
+  "time_min": "2025-12-25 06:00:00",
+  "time_max": "2025-12-31 23:00:00",
+  "validation_metrics_corrected": {
+    "RMSE": 11.349193150751614,
+    "MAE": 8.73206294024432,
+    "R2": 0.8688719341035456,
+    "MAPE_percent": 8.374196869668953,
+    "sMAPE_percent": 7.998198983471321,
+    "MBE": 2.1167882989954063,
+    "Pearson_r": 0.9346735633880717
+  },
+  "validation_metrics_raw": {
+    "RMSE": 252.79039342781624,
+    "MAE": 170.71704192307112,
+    "R2": -64.05591845308648,
+    "MAPE_percent": 184.03670398384736,
+    "sMAPE_percent": 92.44355974239744,
+    "MBE": 95.6381000729419,
+    "Pearson_r": -0.43681521225884684
+  },
+  "improvement_summary": {
+    "RMSE_improvement_percent": 95.5104333685875,
+    "MAE_improvement_percent": 94.8850666331372,
+    "MAPE_improvement_percent": 95.44971373188473,
+    "sMAPE_improvement_percent": 91.3480192608776,
+    "R2_improvement_percent": 101.35642725151135,
+    "Pearson_r_improvement_percent": 313.97459089272866
+  },
+  "model_commentary": [
+    "RMSE của mô hình AI tốt hơn dự báo thô CMAQ khoảng 95.51%.",
+    "MAE giảm khoảng 94.89%, cho thấy sai số tuyệt đối trung bình đã được thu hẹp.",
+    "R² tăng khoảng 101.36%, nghĩa là mô hình AI giải thích biến thiên PM2.5 tốt hơn dự báo thô.",
+    "MBE dương khá rõ, mô hình AI đang có xu hướng dự báo cao hơn thực tế."
+  ]
+}

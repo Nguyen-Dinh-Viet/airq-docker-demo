@@ -1,0 +1,79 @@
+{
+  "model_name": "SILAM",
+  "n_samples_total": 417,
+  "n_train": 333,
+  "n_valid": 84,
+  "n_features": 31,
+  "features": [
+    "hour",
+    "day",
+    "month",
+    "dayofweek",
+    "hour_sin",
+    "hour_cos",
+    "aqi_vn",
+    "pm10_obs",
+    "grid_lat",
+    "grid_lon",
+    "silam_pm25_raw",
+    "silam_pm10_raw",
+    "silam_aqi_raw",
+    "pm25_obs_lag_1",
+    "pm25_obs_lag_3",
+    "pm25_obs_lag_6",
+    "pm25_obs_lag_12",
+    "pm25_obs_rollmean_3",
+    "pm25_obs_rollmean_6",
+    "pm25_obs_rollmean_12",
+    "pm25_obs_rollstd_3",
+    "pm25_obs_rollstd_6",
+    "pm25_obs_rollstd_12",
+    "aqi_vn_lag_1",
+    "aqi_vn_lag_3",
+    "pm10_obs_lag_1",
+    "pm10_obs_lag_3",
+    "pm10_obs_lag_6",
+    "stn_HN_GP",
+    "stn_HN_NC",
+    "stn_HN_NVC"
+  ],
+  "stations": [
+    "HN_GP",
+    "HN_NC",
+    "HN_NVC"
+  ],
+  "time_min": "2025-12-25 12:00:00",
+  "time_max": "2025-12-31 23:00:00",
+  "validation_metrics_corrected": {
+    "RMSE": 9.745985390827208,
+    "MAE": 8.048984709240141,
+    "R2": 0.9052671411139543,
+    "MAPE_percent": 8.155301539400941,
+    "sMAPE_percent": 7.945638124590196,
+    "MBE": 0.4577876499720982,
+    "Pearson_r": 0.9601514008093285
+  },
+  "validation_metrics_raw": {
+    "RMSE": 71.84969436113136,
+    "MAE": 54.87946492149716,
+    "R2": -4.1487165305248075,
+    "MAPE_percent": 53.78884864817787,
+    "sMAPE_percent": 40.48650294803649,
+    "MBE": 30.901936394827707,
+    "Pearson_r": 0.12245915852599289
+  },
+  "improvement_summary": {
+    "RMSE_improvement_percent": 86.43559241624345,
+    "MAE_improvement_percent": 85.3333396731293,
+    "MAPE_improvement_percent": 84.83830432448342,
+    "sMAPE_improvement_percent": 80.37460006168415,
+    "R2_improvement_percent": 121.82041444512575,
+    "Pearson_r_improvement_percent": 684.0584668116343
+  },
+  "model_commentary": [
+    "RMSE của mô hình AI tốt hơn dự báo thô SILAM khoảng 86.44%.",
+    "MAE giảm khoảng 85.33%, cho thấy sai số tuyệt đối trung bình đã được thu hẹp.",
+    "R² tăng khoảng 121.82%, nghĩa là mô hình AI giải thích biến thiên PM2.5 tốt hơn dự báo thô.",
+    "MBE nhỏ, thiên lệch trung bình của mô hình AI đang ở mức chấp nhận được."
+  ]
+}

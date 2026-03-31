@@ -1,0 +1,35 @@
+airq-docker-demo/
+├─ docker-compose.yml
+├─ .env
+├─ README.md
+│
+├─ ai/
+│  ├─ Dockerfile
+│  ├─ requirements.txt
+│  ├─ entrypoint.sh
+│  └─ src/
+│     ├─ train_and_correct.py: script hồi quy chính
+│     ├─ extract_silam_subset.py: cắt một vùng nhỏ quanh Hà Nội từ silam_full.nc
+│     ├─ nc_to_forecast_csv.py: chuyển dữ liệu NetCDF subset thành forecast_from_silam.csv tại vị trí 1–2 trạm
+│     └─ save_predictions_to_db.py: đẩy kết quả đã hiệu chỉnh vào PostgreSQL
+│
+├─ db/
+│  └─ init/
+│     └─ 01_init.sql: tạo bảng DB khi container PostgreSQL khởi động lần đầu
+│
+├─ data/
+│  ├─ raw/
+│  │  ├─ stations_hanoi.csv: danh sách 1–2 trạm Hà Nội
+│  │  ├─ observations_hanoi.csv: dữ liệu lịch sử PM2.5, AQI
+│  │  └─ silam_full.nc: file NetCDF gốc từ SILAM/CMAQ
+│  │
+│  ├─ subset/
+│  │  └─ silam_hanoi_subset.nc: vùng con đã cắt quanh Hà Nội để demo nhẹ
+│  │
+│  └─ derived/
+│     └─ forecast_from_silam.csv: dự báo thô theo thời gian và trạm, là đầu vào cho script AI
+│
+└─ outputs/
+   ├─ metrics.json
+   ├─ predicted_validation.csv
+   └─ corrected_forecast.csv
